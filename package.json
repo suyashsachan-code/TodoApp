@@ -4,9 +4,30 @@
   "description": "Personal Todo App with Always-on-Top and Transparency",
   "main": "main.js",
   "scripts": {
-    "start": "electron ."
+    "start": "electron .",
+    "build": "electron-packager . MyTodo --platform=win32 --arch=x64 --out=release --overwrite --ignore=release --ignore=node_modules/@electron/packager --ignore=node_modules/electron-builder"
+  },
+  "build": {
+    "appId": "com.personal.mytodo",
+    "productName": "MyTodo",
+    "win": {
+      "icon": "build/icon.png",
+      "target": "portable"
+    },
+    "portable": {
+      "artifactName": "MyTodo.exe"
+    },
+    "files": [
+      "index.html",
+      "main.js",
+      "preload.js",
+      "package.json",
+      "build/**"
+    ]
   },
   "devDependencies": {
-    "electron": "^29.4.6"
+    "@electron/packager": "^19.1.0",
+    "electron": "^29.4.6",
+    "electron-builder": "^24.13.3"
   }
 }

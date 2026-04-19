@@ -1,5 +1,8 @@
 node_modules/
 dist/
 out/
+release/
+build/
+create_shortcut.ps1
 .DS_Store
 Thumbs.db

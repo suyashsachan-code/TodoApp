@@ -1,0 +1,12 @@
+{
+  "name": "my-todo-app",
+  "version": "1.0.0",
+  "description": "Personal Todo App with Always-on-Top and Transparency",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^29.4.6"
+  }
+}

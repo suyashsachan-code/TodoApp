@@ -55,13 +55,7 @@
       border-bottom: 1px solid var(--border);
       flex-shrink: 0;
       position: relative;
-    }
-
-    #drag-region {
-      position: absolute;
-      top: 0; left: 0; right: 90px; bottom: 0;
       -webkit-app-region: drag;
-      z-index: 1;
     }
 
     /* Header Left Group */
@@ -70,8 +64,6 @@
       align-items: center;
       gap: 20px;
       padding-left: 16px;
-      z-index: 2;
-      -webkit-app-region: no-drag;
     }
 
     #app-title {
@@ -100,6 +92,7 @@
     }
 
     #trans-slider {
+      -webkit-app-region: no-drag;
       -webkit-appearance: none;
       appearance: none;
       width: 80px;
@@ -380,7 +373,6 @@
 
   <!-- Header -->
   <div id="header">
-    <div id="drag-region"></div>
     <div class="header-left">
       <div id="app-title">REMAINING TASKS</div>
       <div id="slider-container">
